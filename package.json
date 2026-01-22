@@ -1,0 +1,24 @@
+{
+  "name": "no-backend-framework",
+  "version": "1.0.0",
+  "description": "It's very simply framework, we are developing, we will on update the git repo , stay turn for the more update !!..",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ssrinath-sri/no-backend-framework-js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ssrinath-sri/no-backend-framework-js/issues"
+  },
+  "homepage": "https://github.com/ssrinath-sri/no-backend-framework-js#readme",
+  "dependencies": {
+    "middy": "^0.36.0"
+  }
+}
